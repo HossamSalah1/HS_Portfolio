@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+h1 h2 {
+  font-family: "Saira", sans-serif;
+}
+:root {
+  --prim-color: #033b4a;
+  --seco-color: #20c997;
+  --gray: #4a4a4d;
+  --bg-prim: #ecf0f3;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+header {
+  background-color: var(--bg-prim);
+  height: 100vh;
+}
+#home #logo{
+    color: var(--prim-color);
+    font-size: 25px;
+    font-weight: 600;
+}
+header .navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+  position: fixed;
+  width: 100%;
+}
+header .navbar .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 1.5rem 2rem;
+}
+header .navbar .nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .navbar .nav ul a{
+  margin: 0 15px;
+  color: var(--prim-color);
+  font-weight: 600;
+}
+
+
+/*  */
+/* .navbar{
+    background-color: rgb(21, 106, 106);
+}
+.nav{
+    background-color: rgb(188, 33, 9);
+    margin: ;
+}
+.nav a{
+    float: left;
+}
+.nav ul{
+    float: right;
+}
+
+.nav ul li{
+    float: left;
+}
+.clear{clear: both;} */
+/* <!--  n a v     e n d -> */
